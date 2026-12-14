@@ -20,6 +20,10 @@
     mesa-demos
     vulkan-tools
     clinfo
+    ffmpeg
+    libva
+    libva-utils
+
     davinci-resolve
   ];
 

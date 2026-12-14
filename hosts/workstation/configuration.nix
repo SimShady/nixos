@@ -19,6 +19,7 @@
   nixpkgs.config.allowUnfree = true;
 
   boot.initrd.kernelModules = ["amdgpu"];
+  boot.kernelParams = ["usbcore.autosuspend=-1"];
 
   environment.variables = {
     RUSTICL_ENABLE = "radeonsi";

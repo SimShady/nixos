@@ -39,6 +39,9 @@
     openscad
     gdb
     codex
+    melonds
+    glib
+    gsettings-desktop-schemas
   ];
 
   environment.variables = {
