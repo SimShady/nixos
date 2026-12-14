@@ -38,6 +38,7 @@
     ipmiview
     openscad
     gdb
+    codex
   ];
 
   environment.variables = {
